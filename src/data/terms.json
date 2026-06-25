@@ -1,0 +1,36 @@
+{
+  "title": "Termos de Uso",
+  "intro": "Bem-vindo ao Guia de Educação (https://www.guiasdeeducacao.com.br/). Ao acessar e utilizar este portal, você concorda com estes Termos de Uso.",
+  "sections": [
+    {
+      "title": "1. Uso do conteúdo",
+      "paragraphs": [
+        "Textos, imagens, marcas, logotipos, gráficos, bancos de dados, layouts e materiais editoriais publicados no portal pertencem ao Guia de Educação ou a seus licenciantes, salvo indicação em contrário."
+      ],
+      "items": [
+        "Você pode compartilhar links públicos para nossas matérias.",
+        "Citações curtas devem incluir crédito visível ao Guia de Educação e link para a fonte original.",
+        "É proibida a reprodução integral sem autorização."
+      ]
+    },
+    {
+      "title": "2. Informações educacionais",
+      "paragraphs": [
+        "Calendários, editais, normas, políticas públicas e informações institucionais podem mudar. O leitor deve confirmar dados críticos diretamente com fontes oficiais."
+      ]
+    },
+    {
+      "title": "3. Links externos",
+      "paragraphs": [
+        "Links externos podem levar a sites de terceiros, cujos conteúdos, segurança e políticas não são controlados pelo Guia de Educação."
+      ]
+    },
+    {
+      "title": "4. Contato",
+      "paragraphs": [
+        "E-mail de contato: redacao@guiasdeeducacao.com.br",
+        "Endereço editorial: Brasil"
+      ]
+    }
+  ]
+}

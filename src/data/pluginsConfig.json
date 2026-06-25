@@ -1,0 +1,26 @@
+{
+    "seo": {
+        "enabled": true,
+        "orgName": "Guia de Educação",
+        "orgLogo": "/images/logo-guia-educacao.svg"
+    },
+    "emailList": {
+        "enabled": true,
+        "popup": {
+            "enabled": false,
+            "headline": "Inscreva-se na newsletter do Guia de Educação",
+            "subheadline": "Receba artigos sobre educação e livros no seu e-mail."
+        },
+        "inline": {
+            "enabled": false,
+            "subheadline": "Receba conteúdos sobre educação direto no seu e-mail."
+        }
+    },
+    "ai": {
+        "provider": "openai",
+        "apiKey": "",
+        "openaiApiKey": "",
+        "geminiApiKey": "",
+        "pexelsApiKey": ""
+    }
+}

@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "label": "Home",
+      "href": "/",
+      "showCategories": false
+    },
+    {
+      "label": "Educação",
+      "href": "/blog?cat=educacao",
+      "showCategories": false
+    },
+    {
+      "label": "Livros",
+      "href": "/blog?cat=livros"
+    },
+    {
+      "label": "Alfabetização",
+      "href": "/blog?cat=alfabetizacao"
+    },
+    {
+      "label": "Enem",
+      "href": "/blog?cat=enem-e-vestibulares"
+    },
+    {
+      "label": "Escola",
+      "href": "/blog?cat=escola"
+    },
+    {
+      "label": "Guias de Estudo",
+      "href": "/blog?cat=guias-de-estudo"
+    }
+  ]
+}

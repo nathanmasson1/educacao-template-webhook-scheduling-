@@ -1,0 +1,83 @@
+{
+  "seo": {
+    "title": "Sobre o Guia de Educação",
+    "description": "Conheça o Guia de Educação, blog brasileiro sobre educação, livros, escola, alfabetização e aprendizagem.",
+    "image": "/images/educacao-hero.svg"
+  },
+  "hero": {
+    "label": "Sobre",
+    "title": "Educação, livros e aprendizagem",
+    "titleAccent": "com contexto para decidir melhor",
+    "paragraphs": [
+      "O Guia de Educação aproxima leitores de temas que atravessam a escola, a universidade, a formação docente e o hábito de leitura.",
+      "Nossa proposta é publicar conteúdo claro, útil e responsável para estudantes, famílias, professores e todos que acreditam no poder dos livros."
+    ],
+    "stats": [
+      {
+        "number": "100%",
+        "label": "educação"
+      },
+      {
+        "number": "BR",
+        "label": "contexto brasileiro"
+      },
+      {
+        "number": "Leitura",
+        "label": "formação de leitores"
+      }
+    ]
+  },
+  "mission": {
+    "label": "Nossa missão",
+    "title": "Informar sem complicar",
+    "subtitle": "Cada publicação nasce para ajudar o leitor a entender educação com menos ruído e mais utilidade.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Clareza",
+        "text": "Explicamos temas educacionais em linguagem acessível, sem perder precisão."
+      },
+      {
+        "number": "02",
+        "title": "Leitura",
+        "text": "Valorizamos livros, bibliotecas e práticas que fortalecem repertório."
+      },
+      {
+        "number": "03",
+        "title": "Serviço",
+        "text": "Organizamos guias, calendários, dicas e orientações para o cotidiano de estudo."
+      },
+      {
+        "number": "04",
+        "title": "Responsabilidade",
+        "text": "Priorizamos checagem, contexto e transparência editorial."
+      }
+    ]
+  },
+  "values": [
+    {
+      "title": "Educação pública e privada",
+      "text": "Cobrimos temas que interessam a diferentes redes, comunidades e realidades."
+    },
+    {
+      "title": "Professor no centro",
+      "text": "Reconhecemos a importância da prática docente e da formação continuada."
+    },
+    {
+      "title": "Livros como base",
+      "text": "Tratamos leitura como ferramenta de aprendizagem, cidadania e imaginação."
+    }
+  ],
+  "cta": {
+    "title": "Tem uma pauta sobre educação?",
+    "text": "Envie sugestões de livros, projetos, pesquisas, histórias de escola ou temas que merecem explicação.",
+    "ctaPrimary": {
+      "text": "Enviar pauta",
+      "href": "/contato"
+    },
+    "ctaSecondary": {
+      "text": "Ler artigos",
+      "href": "/blog"
+    }
+  }
+}

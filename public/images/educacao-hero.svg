@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Mesa de estudos com livros e caderno</title>
+  <desc id="desc">Ilustração editorial para blog de educação, com livros, lápis, caderno e luz natural.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#dbeafe"/>
+      <stop offset=".52" stop-color="#ecfdf5"/>
+      <stop offset="1" stop-color="#fff7d6"/>
+    </linearGradient>
+    <linearGradient id="book" x1="0" x2="1">
+      <stop stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <circle cx="1290" cy="180" r="110" fill="#f2b705" opacity=".85"/>
+  <rect x="150" y="650" width="1300" height="120" rx="28" fill="#c08457"/>
+  <rect x="250" y="394" width="410" height="250" rx="22" fill="#fff" stroke="#d7dfec" stroke-width="8"/>
+  <path d="M455 408v220" stroke="#d7dfec" stroke-width="7"/>
+  <path d="M302 460h108M302 504h122M302 548h82M500 460h104M500 504h82M500 548h118" stroke="#2563eb" stroke-width="12" stroke-linecap="round"/>
+  <rect x="752" y="308" width="170" height="336" rx="18" fill="url(#book)" transform="rotate(-8 752 308)"/>
+  <rect x="905" y="342" width="170" height="302" rx="18" fill="#34d399" transform="rotate(5 905 342)"/>
+  <rect x="1046" y="286" width="164" height="358" rx="18" fill="#f97316" transform="rotate(-2 1046 286)"/>
+  <path d="M795 388h72M782 442h88M778 496h75" stroke="#fff" stroke-width="14" stroke-linecap="round" opacity=".8"/>
+  <path d="M956 420h66M956 474h72M956 528h58" stroke="#102033" stroke-width="13" stroke-linecap="round" opacity=".35"/>
+  <path d="M1096 376h64M1096 430h68M1096 484h46" stroke="#fff8da" stroke-width="14" stroke-linecap="round" opacity=".9"/>
+  <rect x="1210" y="570" width="260" height="32" rx="16" fill="#102033" opacity=".85" transform="rotate(-19 1210 570)"/>
+  <rect x="1168" y="584" width="72" height="32" rx="16" fill="#f2b705" transform="rotate(-19 1168 584)"/>
+  <path d="M220 760h1110" stroke="#7c4a2d" stroke-width="18" stroke-linecap="round" opacity=".35"/>
+</svg>

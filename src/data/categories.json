@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Educação",
+    "slug": "educacao",
+    "description": "Notícias, políticas públicas, tendências e debates sobre o ensino no Brasil."
+  },
+  {
+    "name": "Livros",
+    "slug": "livros",
+    "description": "Indicações, resenhas, lançamentos e caminhos de leitura para diferentes idades."
+  },
+  {
+    "name": "Alfabetização",
+    "slug": "alfabetizacao",
+    "description": "Métodos, práticas e materiais para fortalecer leitura, escrita e compreensão."
+  },
+  {
+    "name": "Enem e Vestibulares",
+    "slug": "enem-e-vestibulares",
+    "description": "Guias de estudo, organização, repertório e preparação para provas."
+  },
+  {
+    "name": "Escola",
+    "slug": "escola",
+    "description": "Rotina escolar, gestão, aprendizagem, família e formação de professores."
+  },
+  {
+    "name": "Tecnologia Educacional",
+    "slug": "tecnologia-educacional",
+    "description": "Ferramentas digitais, plataformas, IA na educação e uso responsável da tecnologia."
+  },
+  {
+    "name": "Carreira Docente",
+    "slug": "carreira-docente",
+    "description": "Formação continuada, práticas de sala de aula, concursos e valorização profissional."
+  },
+  {
+    "name": "Guias de Estudo",
+    "slug": "guias-de-estudo",
+    "description": "Métodos, planos, organização e hábitos para estudar melhor."
+  }
+]

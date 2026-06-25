@@ -1,0 +1,88 @@
+{
+  "seo": {
+    "title": "Contato",
+    "description": "Entre em contato com o Guia de Educação para sugestões de pauta, correções, livros, projetos educacionais ou parcerias editoriais.",
+    "image": "/images/educacao-hero.svg"
+  },
+  "hero": {
+    "label": "Contato",
+    "title": "Fale",
+    "titleAccent": "com a redação",
+    "subtitle": "Tem uma pauta sobre educação, livro, escola, alfabetização ou estudo? Envie para o Guia de Educação."
+  },
+  "methods": [
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z\"/><polyline points=\"22,6 12,13 2,6\"/></svg>",
+      "title": "E-mail",
+      "detail": "redacao@guiasdeeducacao.com.br",
+      "description": "Envie sua pauta, sugestão de livro, correção ou proposta editorial."
+    },
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"2\" width=\"20\" height=\"20\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"17.5\" cy=\"6.5\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+      "title": "Instagram",
+      "detail": "@guiadeeducacao",
+      "description": "Acompanhe chamadas, listas de livros, dicas de estudo e bastidores editoriais."
+    }
+  ],
+  "form": {
+    "title": "Envie uma mensagem",
+    "subtitle": "Preencha o formulário abaixo e retornaremos o mais breve possível.",
+    "nameLabel": "Nome",
+    "namePlaceholder": "Seu nome",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "seu@email.com",
+    "subjectLabel": "Assunto",
+    "subjectPlaceholder": "Selecione um assunto",
+    "subjects": [
+      {
+        "value": "sugestao",
+        "label": "Sugestão de pauta"
+      },
+      {
+        "value": "livro",
+        "label": "Livro ou resenha"
+      },
+      {
+        "value": "escola",
+        "label": "Projeto escolar"
+      },
+      {
+        "value": "correcao",
+        "label": "Correção de informação"
+      },
+      {
+        "value": "parceria",
+        "label": "Proposta de parceria"
+      },
+      {
+        "value": "outro",
+        "label": "Outro"
+      }
+    ],
+    "messageLabel": "Mensagem",
+    "messagePlaceholder": "Conte sua sugestão sobre educação, livros ou aprendizagem...",
+    "submitText": "Enviar mensagem",
+    "successText": "Mensagem enviada!"
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "q": "Posso sugerir uma pauta?",
+        "a": "Sim. Envie contexto, links, documentos e contatos que ajudem a redação a checar a informação."
+      },
+      {
+        "q": "O Guia de Educação publica resenhas?",
+        "a": "Sim. Avaliamos obras de interesse educacional, literatura, livros infantis e materiais de apoio ao estudo."
+      },
+      {
+        "q": "Como pedir uma correção?",
+        "a": "Informe o link da publicação, o trecho questionado e a fonte correta para verificação."
+      },
+      {
+        "q": "Aceitam projetos de escolas e professores?",
+        "a": "Sim. Priorizamos experiências verificáveis que possam inspirar outras comunidades educacionais."
+      }
+    ]
+  }
+}

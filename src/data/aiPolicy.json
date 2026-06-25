@@ -1,0 +1,31 @@
+{
+  "title": "Política de Uso de Inteligência Artificial",
+  "intro": "No Guia de Educação (https://www.guiasdeeducacao.com.br/), ferramentas de inteligência artificial podem ser usadas como apoio técnico e editorial. A responsabilidade final por qualquer conteúdo publicado permanece humana.",
+  "sections": [
+    {
+      "title": "1. Uso permitido",
+      "paragraphs": [
+        "A IA pode apoiar pesquisa inicial, organização de pautas, revisão de clareza e tarefas técnicas."
+      ]
+    },
+    {
+      "title": "2. Revisão humana",
+      "paragraphs": [
+        "Todo conteúdo editorial deve passar por revisão humana antes da publicação."
+      ]
+    },
+    {
+      "title": "3. Limites",
+      "paragraphs": [
+        "Não usamos IA como substituta de checagem, responsabilidade editorial ou validação de informações sensíveis."
+      ]
+    },
+    {
+      "title": "4. Contato",
+      "paragraphs": [
+        "Responsável editorial: Redação Guia de Educação",
+        "E-mail: redacao@guiasdeeducacao.com.br"
+      ]
+    }
+  ]
+}

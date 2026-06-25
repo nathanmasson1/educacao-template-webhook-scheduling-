@@ -1,0 +1,124 @@
+{
+  "hero": {
+    "badge": "Educação para todos",
+    "title": "Guias, livros e ideias para aprender melhor",
+    "subtitle": "O Guia de Educação reúne notícias, análises, resenhas e orientações práticas para estudantes, famílias, professores e leitores.",
+    "ctaPrimary": {
+      "text": "Ler artigos",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Enviar pauta",
+      "href": "/contato"
+    },
+    "image": "/images/educacao-hero.svg",
+    "stats": [
+      {
+        "number": "Leitura",
+        "label": "formação de leitores"
+      },
+      {
+        "number": "Escola",
+        "label": "rotina e aprendizagem"
+      },
+      {
+        "number": "BR",
+        "label": "educação brasileira"
+      }
+    ],
+    "featured": [
+      {
+        "tag": "Livros",
+        "title": "Indicações para ampliar repertório e criar hábito de leitura"
+      },
+      {
+        "tag": "Estudo",
+        "title": "Métodos simples para organizar provas, tarefas e revisões"
+      },
+      {
+        "tag": "Escola",
+        "title": "Debates sobre sala de aula, famílias e políticas educacionais"
+      }
+    ]
+  },
+  "socialProof": {
+    "stats": [
+      {
+        "number": "Livros",
+        "suffix": "",
+        "label": "resenhas",
+        "detail": "clássicos, lançamentos, literatura infantil e obras para formação"
+      },
+      {
+        "number": "Enem",
+        "suffix": "",
+        "label": "preparação",
+        "detail": "redação, repertório, calendário, revisão e organização de estudos"
+      },
+      {
+        "number": "Escola",
+        "suffix": "",
+        "label": "aprendizagem",
+        "detail": "rotina, família, professores, inclusão e gestão escolar"
+      },
+      {
+        "number": "Leitura",
+        "suffix": "",
+        "label": "hábito",
+        "detail": "alfabetização, compreensão, bibliotecas e mediação leitora"
+      }
+    ],
+    "brands": [
+      "Educação",
+      "Livros",
+      "Alfabetização",
+      "Enem",
+      "Escola",
+      "Professores",
+      "Leitura",
+      "Guias de Estudo"
+    ]
+  },
+  "postsGrid": {
+    "label": "Últimos artigos",
+    "title": "Educação, livros e aprendizagem em pauta",
+    "subtitle": "Conteúdo claro para acompanhar mudanças na educação e transformar informação em prática.",
+    "limit": 9,
+    "ctaText": "Ver todos os artigos",
+    "ctaHref": "/blog"
+  },
+  "about": {
+    "label": "Sobre o Guia de Educação",
+    "title": "Conteúdo educacional com",
+    "titleAccent": "clareza, contexto e cuidado",
+    "text1": "O Guia de Educação nasceu para aproximar estudantes, famílias, professores e leitores de informações confiáveis sobre aprendizagem.",
+    "text2": "Nossa cobertura combina notícias, resenhas, guias práticos e análises sobre livros, escola, alfabetização, Enem e formação docente.",
+    "imagePrimary": "/images/educacao-livros.svg",
+    "imageSecondary": "/images/educacao-sala.svg",
+    "ctaPrimary": {
+      "text": "Conheça o projeto",
+      "href": "/sobre"
+    },
+    "ctaSecondary": {
+      "text": "Fale conosco",
+      "href": "/contato"
+    },
+    "features": [
+      {
+        "number": "01",
+        "title": "Educação explicada",
+        "description": "Traduzimos debates, políticas e tendências educacionais em linguagem direta e útil."
+      },
+      {
+        "number": "02",
+        "title": "Livros e leitura",
+        "description": "Publicamos resenhas, listas e caminhos para formar leitores em diferentes fases da vida."
+      },
+      {
+        "number": "03",
+        "title": "Guias práticos",
+        "description": "Organizamos dicas de estudo, preparação para provas e rotinas de aprendizagem."
+      }
+    ]
+  }
+}

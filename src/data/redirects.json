@@ -1,0 +1,146 @@
+[
+  {
+    "from": "/noticias/escolas-brasileiras-incluem-xadrez-no-curriculo",
+    "to": "/escolas-brasileiras-incluem-xadrez-no-curriculo",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782346548387"
+  },
+  {
+    "from": "/ead/49/como-funcionam-os-cursos-online",
+    "to": "como-funcionam-os-cursos-online",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782346568104"
+  },
+  {
+    "from": "/noticias/cerca-de-50-cursam-pedagogia-a-distancia",
+    "to": "/cerca-de-50-cursam-pedagogia-a-distancia",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782346586863"
+  },
+  {
+    "from": "/noticias/curso-online-prepara-alunos-da-rede-publica",
+    "to": "/curso-online-prepara-alunos-da-rede-publica",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782346607589"
+  },
+  {
+    "from": "/vestibularcarreiras/194/especialista-cria-gramatica-desvinculada-de-regras",
+    "to": "/especialista-cria-gramatica-desvinculada-de-regras",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782346672955"
+  },
+  {
+    "from": "/noticias/universidade-dos-eua-lanca-pre-mba-especializado-em-gestao",
+    "to": "/universidade-dos-eua-lanca-pre-mba-especializado-em-gestao",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782346702475"
+  },
+  {
+    "from": "/home",
+    "to": "/",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782346717284"
+  },
+  {
+    "from": "/noticias/faculdade-troca-a-grade-curricular-por-ensino-de-competencias",
+    "to": "/faculdade-troca-a-grade-curricular-por-ensino-de-competencias",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782346734593"
+  },
+  {
+    "from": "/noticias/administracao-foi-curso-mais-concorrido-da-federal-do-amazonas",
+    "to": "/administracao-foi-curso-mais-concorrido-da-federal-do-amazonas",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782346754840"
+  },
+  {
+    "from": "/noticias/plataforma-do-google-para-professores-ja-esta-disponivel",
+    "to": "/plataforma-do-google-para-professores-ja-esta-disponivel",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782346773210"
+  },
+  {
+    "from": "/noticias/enem-2014-tem-mais-de-15-mil-candidatos-idosos",
+    "to": "/enem-2014-tem-mais-de-15-mil-candidatos-idosos",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782346811068"
+  },
+  {
+    "from": "/agendas/inscricoes-para-semana-de-midias-cidadania-e-educacao-na-cultura-digital-",
+    "to": "/inscricoes-para-semana-de-midias-cidadania-e-educacao-na-cultura-digital-",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782346853972"
+  },
+  {
+    "from": "/noticias/10-fatos-curiosos-que-aconteceram-no-enem-2014",
+    "to": "/10-fatos-curiosos-que-aconteceram-no-enem-2014",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782346872914"
+  },
+  {
+    "from": "/boaescola/124/por-que-alguns-professores-brigam-com-a-tecnologia",
+    "to": "/por-que-alguns-professores-brigam-com-a-tecnologia",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782346891581"
+  },
+  {
+    "from": "/ead/115/aluno-precisa-se-sentir-menos-isolado-e-colaborar-produzindo-conteudo",
+    "to": "/aluno-precisa-se-sentir-menos-isolado-e-colaborar-produzindo-conteudo",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782346969919"
+  },
+  {
+    "from": "/agendas/jornada-sobre-educacao-a-distancia",
+    "to": "/jornada-sobre-educacao-a-distancia",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782346999985"
+  },
+  {
+    "from": "/boaescola/204/programacao-para-criancas-vira-tendencia-no-brasil",
+    "to": "/programacao-para-criancas-vira-tendencia-no-brasil",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782347017759"
+  },
+  {
+    "from": "/como-usar-ia-para-estudar/815",
+    "to": "/como-usar-ia-para-estudar",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1782347032015"
+  }
+]

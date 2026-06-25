@@ -1,0 +1,49 @@
+{
+  "name": "Guia de Educação",
+  "description": "Blog brasileiro sobre educação, livros, aprendizagem, escola e formação de leitores.",
+  "url": "https://www.guiasdeeducacao.com.br/",
+  "author": "Redação Guia de Educação",
+  "language": "pt-BR",
+  "logo": "/images/logo-guia-educacao.svg",
+  "footerLogo": "/images/logo-guia-educacao-light.svg",
+  "favicon": "/favicon.svg",
+  "logoMark": "GE",
+  "ctaText": "Enviar pauta",
+  "ctaHref": "/contato",
+  "theme": {
+    "primary": "#2563eb",
+    "accent": "#f2b705",
+    "font": "inter",
+    "dark": "#102033"
+  },
+  "social": {
+    "instagram": "",
+    "twitter": "",
+    "facebook": "",
+    "pinterest": "",
+    "youtube": ""
+  },
+  "contact": {
+    "email": "redacao@guiasdeeducacao.com.br",
+    "phone": "",
+    "address": "Brasil",
+    "name": "Redação"
+  },
+  "legal": {
+    "terms_last_updated": "24 de junho de 2026",
+    "privacy_last_updated": "24 de junho de 2026"
+  },
+  "phone": "",
+  "address": "Brasil",
+  "ai": {
+    "openaiKey": ""
+  },
+  "footer": {
+    "copyright": "@2026",
+    "description": "Conteúdo independente sobre educação, livros e aprendizagem."
+  },
+  "seo": {
+    "title": "Guia de Educação",
+    "description": "Educação, livros, alfabetização, escola, Enem, carreira docente e guias de estudo em português do Brasil."
+  }
+}
